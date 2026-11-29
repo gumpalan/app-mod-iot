@@ -1,0 +1,8 @@
+# Override dependensi ke direktori lokal untuk pengembangan multi-repo.
+# Salin berkas ini menjadi pubspec_overrides.yaml.
+
+dependency_overrides:
+  core_api:
+    path: ../app-core-api
+  core_ui:
+    path: ../app-core-ui

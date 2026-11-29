@@ -45,17 +45,18 @@ Jalankan seluruh pengujian widget dan model modul:
 flutter test
 ```
 
-## Dependensi Path Lokal
+## Dependensi & Development Lokal
 
-Modul ini saat ini bergantung pada `core_api` dan `core_ui` menggunakan direktori lokal:
+Secara default (`pubspec.yaml`), modul ini bergantung pada `core_api` dan `core_ui` dari repositori GitHub dengan tag versi terkunci (`ref: v1.0.0`).
 
-```yaml
-dependencies:
-  core_api:
-    path: ../app-core-api
-  core_ui:
-    path: ../app-core-ui
+Untuk pengembangan lokal bersama `app-core-api` dan `app-core-ui` tanpa harus push ke GitHub terlebih dahulu, salin berkas override yang sudah diabaikan oleh `.gitignore`:
+
+```bash
+cp pubspec_overrides.yaml.example pubspec_overrides.yaml
+flutter pub get
 ```
+
+Pastikan folder `app-core-api`, `app-core-ui`, dan `app-mod-iot` berada sejajar dalam satu direktori induk.
 
 ## Lisensi dan Dependensi
 

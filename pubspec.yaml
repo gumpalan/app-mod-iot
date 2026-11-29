@@ -13,9 +13,13 @@ dependencies:
   go_router: ^14.8.1
   fl_chart: ^0.69.0
   core_api:
-    path: ../app-core-api
+    git:
+      url: https://github.com/gumpalan/app-core-api.git
+      ref: v1.0.0
   core_ui:
-    path: ../app-core-ui
+    git:
+      url: https://github.com/gumpalan/app-core-ui.git
+      ref: v1.0.0
 
 dev_dependencies:
   flutter_test:
